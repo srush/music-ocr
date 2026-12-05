@@ -4,6 +4,7 @@ import argparse
 import json
 from pathlib import Path
 import sys
+import xml.etree.ElementTree as ET
 
 
 def parser():
@@ -33,6 +34,31 @@ def parser():
     runs.add_argument("first", type=Path)
     runs.add_argument("second", type=Path)
     runs.add_argument("--out", type=Path, required=True)
+    review = sub.add_parser("review", help="Run agent-assisted scan review, corrections and checked export")
+    review_sub = review.add_subparsers(dest="review_command", required=True)
+    start = review_sub.add_parser("start", help="Run both OCR models and create visual review packets")
+    start.add_argument("source", type=Path)
+    start.add_argument("--out", type=Path, required=True)
+    start.add_argument("--pages")
+    start.add_argument("--regions", type=Path)
+    start.add_argument("--dpi", type=int, default=240)
+    start.add_argument("--device", choices=["auto", "cuda", "cpu"], default="auto")
+    start.add_argument("--preprocess", choices=["deskew", "raw"], default="deskew")
+    start.add_argument("--expected-staves", type=int, default=2)
+    start.add_argument("--threads", type=int, default=4)
+    prepare = review_sub.add_parser("prepare", help="Build review packets from existing runs (first is the base)")
+    prepare.add_argument("first", type=Path)
+    prepare.add_argument("second", type=Path)
+    prepare.add_argument("--out", type=Path, required=True)
+    apply = review_sub.add_parser("apply", help="Apply revision-bound measure decisions and render a candidate")
+    apply.add_argument("packet_dir", type=Path)
+    apply.add_argument("--decisions", type=Path, required=True)
+    apply.add_argument("--out", type=Path, required=True)
+    finalize = review_sub.add_parser("finalize", help="After inspecting the candidate engraving, validate and package")
+    finalize.add_argument("candidate", type=Path)
+    finalize.add_argument("--out", type=Path, required=True)
+    finalize.add_argument("--reviewer", required=True, help="Who actually inspected the final engraving")
+    finalize.add_argument("--default-tempo", type=int, default=80)
     fingers = sub.add_parser("fingerings", help="Create an offline finger-number and hand-reminder editor")
     fingers.add_argument("score", type=Path)
     fingers.add_argument("--out", type=Path, required=True)
@@ -108,6 +134,15 @@ def main(argv=None):
             args.out.parent.mkdir(parents=True, exist_ok=True)
             args.out.write_text(xml, encoding="utf-8")
             value = {"output": str(args.out.resolve()), **annotation_summary(xml)}
+        elif args.command == "review":
+            from .review import start_review, prepare_reviews, apply_review, finalize_review
+            options = vars(args).copy()
+            options.pop("command")
+            action = options.pop("review_command")
+            if action == "start" and (not 72 <= args.dpi <= 600 or args.threads < 1 or args.expected_staves < 1):
+                ap.error("--dpi must be 72-600; --threads and --expected-staves must be positive")
+            value = {"start": start_review, "prepare": prepare_reviews, "apply": apply_review,
+                     "finalize": finalize_review}[action](**options)
         elif args.command == "piano-marvel":
             from .piano_marvel import prepare_bundle, upload_bundle
             options = vars(args).copy()
@@ -117,7 +152,9 @@ def main(argv=None):
         print(json.dumps(value, indent=2))
         if args.command == "piano-marvel" and value.get("failures"):
             return 2
+        if args.command == "review" and (value.get("failures") or value.get("unresolved") or value.get("validation", {}).get("issues")):
+            return 2
         return 2 if args.command == "validate" and value["issues"] else 0
-    except (ValueError, OSError, RuntimeError, ImportError) as e:
+    except (ValueError, OSError, RuntimeError, ImportError, ET.ParseError) as e:
         print(f"musicocr: {e}", file=sys.stderr)
         return 1

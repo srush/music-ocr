@@ -154,6 +154,32 @@ LEGATO also saves `ID.abc`. The only musical encoding repair converts an exact
 same-voice/staff/duration `note/backup/note` pattern into a chord without changing
 note events. Other problems remain warnings.
 
+## Have the assistant check and fix the score
+
+The review pipeline turns the manual correction process into a repeatable local
+workflow. It runs both models, prepares enlarged measure crops and disagreements,
+records the assistant's scan-based corrections, renders a candidate, then checks
+the MusicXML and MIDI before preparing a Piano Marvel bundle.
+
+```bash
+.venv/bin/musicocr review start score.pdf --pages 8 --regions exercise.regions.json \
+  --device cuda --out output/review-job
+
+# Or reuse existing runs:
+.venv/bin/musicocr review prepare output/copista output/legato --out output/review-packets
+```
+
+Ask the assistant to complete the review, corrections and finalization. Every
+measure must be checked, including ones where the models agree. Finger proposals
+remain unverified until read from the scan. The CLI itself does not perform visual
+judgment or call an LLM API. No additional API key is needed.
+
+`review apply` records revision-bound measure edits and produces a candidate;
+after inspecting it, `review finalize` validates and packages the result. Uncertain
+measures, modified inputs and validation failures block finalization. Original
+model outputs stay unchanged. See [the review workflow](docs/review-pipeline.md)
+for commands, decision format, verification scope and limitations.
+
 ## Evidence and tests
 
 On the 60-exercise book, Copista exported 60 scores in 112.75 seconds and LEGATO
