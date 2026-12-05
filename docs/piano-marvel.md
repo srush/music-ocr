@@ -28,6 +28,9 @@ The bundle includes a download index, ZIP and `bundle.json`. MIDI is derived
 from the same notation as the XML, expanding repeats with music21 when present.
 The XML is not round-tripped through music21, protecting existing annotations.
 Failures are reported individually and produce a nonzero command exit status.
+Music21 import warnings are retained in the bundle's validation issues. These
+can indicate that playback omitted an octave shift, pedal or dynamic marking;
+check those warnings even when a MIDI file was produced.
 
 This does not correct OCR mistakes. Check repeats, grace notes, silent-key
 instructions and cross-staff notation. A reminder saying “hold silently” does

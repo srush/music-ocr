@@ -156,6 +156,11 @@ note events. Other problems remain warnings.
 
 ## Evidence and tests
 
+On the 60-exercise book, Copista exported 60 scores in 112.75 seconds and LEGATO
+exported 59 in 943.28 seconds on an RTX 2080 Ti. Their exact note-event agreement
+on the 59 paired exports was 70.78%; this is **agreement, not accuracy**. LEGATO
+proposed 1,339 finger markings, which have not all been checked.
+
 On one scan-checked development exercise, “Walking” (114 pitched events), Copista
 matched 114, LEGATO-2 matched 113 and Audiveris 5.11 with English OCR matched 55.
 LEGATO recovered 12 of 17 printed finger numbers at the correct positions and

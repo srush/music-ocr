@@ -16,6 +16,40 @@ The report verifies source and image hashes, then shows the source scan and both
 engravings. Model agreement, structural warnings and finger counts are not
 accuracy measurements.
 
+## Full-book run on 2026-12-05
+
+Both engines processed the same 60 exercise crops from *A Dozen a Day, Book 2*
+on the RTX 2080 Ti. The comparison verified identical input-image hashes for all
+59 pairs with successful exports.
+
+| Measurement | Copista-28m | LEGATO-2 |
+| --- | ---: | ---: |
+| Successful MusicXML exports | 60 / 60 | 59 / 60 |
+| Summed per-exercise pipeline time | 112.75 s | 943.28 s |
+| Exported pitched events | 5,559 | 5,805 |
+| Exported scores with timing/layout warnings | 15 | 20 |
+| Predicted finger markings | 0 | 1,339 |
+
+The 59 paired scores have **70.78% exact note-event agreement**; only four pairs
+match exactly under this strict metric. There is no whole-book ground truth, so
+this is not an accuracy score or evidence that either engine is generally better.
+Measure boundaries, staff assignment and onset differences can cause many event
+mismatches. The 1,339 LEGATO finger predictions have not all been checked.
+
+LEGATO failed on Group II no. 4, “Chinning Yourself”: its output contained no
+pitched notes. Failed attempts are included in the summed time. Timings include
+per-exercise preprocessing, transcription, conversion and preview rendering;
+these sequential development runs are not a controlled speed benchmark.
+
+All 59 LEGATO exports parsed with music21 and produced XML/MIDI/source-PDF upload
+bundles. Some imports warn about malformed pedal, wedge or octave-shift markings;
+file creation does not establish correct playback or Piano Marvel compatibility.
+The upload helper retains such warnings. No new live Piano Marvel upload was made.
+
+Copista remains the default for speed and its result on the checked example.
+LEGATO is useful as an alternate reading and for proposed finger markings, which
+still need review. [Machine-readable measurements](benchmark-results.json).
+
 ## Scan-checked Walking example
 
 Physical PDF page 5, Group I no. 5, eight measures and both hands. The assistant

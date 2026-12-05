@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-05",
+  "hardware": "NVIDIA RTX 2080 Ti, 11 GB",
+  "whole_book": {
+    "kind": "same_image_model_agreement",
+    "warning": "Agreement and structural validity are not transcription accuracy. Only separately verified references measure accuracy.",
+    "models": [
+      {
+        "repository": "kobimusic/copista-28m",
+        "revision": "44464d11234a22ba23634ec8eb1e31e3b012021a",
+        "sha256": {
+          "evidence-2m.pt": "7a3eb0362b44016e941680c5df1e133239576592ab134057c3dbac8e9f3b8838",
+          "small/v7_obj-recall-30m_best.pt": "9f1db282271fb1064461387da4a2e15de14b099c49b619c21429cdc45be85cfe"
+        },
+        "backend_commit": "2be4a9d88c15fd6b36fe7c97e0fa816f08804570"
+      },
+      {
+        "repository": "guang-yang/legato-2",
+        "revision": "b45b36b9ed254c62b771da5d0bfd463f8fa87113",
+        "backend_commit": "5dd07d9f494d63036c8bc77a3adefc79a2c27b8e",
+        "sha256": {
+          "config.json": "467d2f9452021187a050f34119c3403aeaf7651392f1a99b5ee5447b41061d24",
+          "generation_config.json": "3b754bd7886dc018142cea646512d6bd0c481a671d49afd58c5bf706f3803cd6",
+          "model.safetensors": "46ba615d6edf6eeb52e131bdfea8bf67407df6c21e89ad2ac99eb2311e20902b",
+          "preprocessor_config.json": "48e495ebf89d7f9ef7fbb59336a149bf31f2af690965e82364ca3fe287673eaa",
+          "segmenter.pt": "25ffc9df07be2fa67d1a14263481232e85ca090b8629ba0b40422651e0c8b3cb",
+          "special_tokens_map.json": "a08b39880c0afa61450a4000c4b31aab4173568b83c50716701ebfadea14d289",
+          "tokenizer.json": "fc0a39771fa05dc1568aaec41d2b6eb3d1b32960527793ac6f8852e5224508c8",
+          "tokenizer_config.json": "46d218a7df6a9e1f571e01360257a06cd91f1f2f5a361059d1c7d1408ee5a047"
+        },
+        "precision": "float32",
+        "beam_size": 1,
+        "repetition_penalty": 1.1,
+        "max_length": 2048,
+        "yolo_conf": 0.7,
+        "yolo_imgsz": 640,
+        "xml_conversion": "upstream abc2xml; no MuseScore rewrite; not published OMR-NED"
+      }
+    ],
+    "compared": 59,
+    "unavailable": 1,
+    "micro_note_agreement_f1": 0.707752074871976,
+    "seconds": [
+      112.75,
+      943.28
+    ],
+    "scores_with_warnings": [
+      15,
+      20
+    ],
+    "fingering_counts": [
+      0,
+      1339
+    ],
+    "copista": {
+      "successful": 60,
+      "pitched_events": 5559,
+      "failures": []
+    },
+    "legato": {
+      "successful": 59,
+      "pitched_events": 5805,
+      "failures": [
+        {
+          "id": "16-group-2-04",
+          "error": "ValueError: No pitched notes detected. This may be a cover/text page or a recognition failure."
+        }
+      ]
+    }
+  },
+  "walking": {
+    "reference_method": "Pitches and durations manually read from the scan by the assistant; not independently human-adjudicated.",
+    "limitations": "One easy exercise, selected during development. Not a held-out benchmark. No claim of whole-book accuracy or general superiority. Excludes engraving, ties, rests and fingerings.",
+    "copista": {
+      "notes": {
+        "sha256": "9f158ba434d20dc1d14e7fe5292b91f19a7792a9993f06a16529b8d0e0c7faa0",
+        "metric": "exact_note_event_f1",
+        "reference_notes": 114,
+        "candidate_notes": 114,
+        "matched": 114,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "missing": 0,
+        "extra": 0,
+        "scope": "Exact part, measure, staff, onset, duration, spelled pitch. Not a perceptual metric; excludes rests, grace notes, ties and engraving."
+      },
+      "fingers": {
+        "reference": 17,
+        "predicted": 0,
+        "matched": 0,
+        "f1": 0.0,
+        "missing_or_wrong_attachment": [
+          [
+            1,
+            "1",
+            "0",
+            "1"
+          ],
+          [
+            7,
+            "1",
+            "3/2",
+            "3"
+          ],
+          [
+            7,
+            "1",
+            "2",
+            "1"
+          ],
+          [
+            8,
+            "1",
+            "0",
+            "5"
+          ],
+          [
+            7,
+            "2",
+            "3",
+            "3"
+          ],
+          [
+            3,
+            "1",
+            "3/2",
+            "4"
+          ],
+          [
+            3,
+            "1",
+            "2",
+            "5"
+          ],
+          [
+            3,
+            "1",
+            "5/2",
+            "4"
+          ],
+          [
+            4,
+            "1",
+            "3/2",
+            "4"
+          ],
+          [
+            4,
+            "1",
+            "2",
+            "5"
+          ],
+          [
+            4,
+            "1",
+            "5/2",
+            "4"
+          ],
+          [
+            5,
+            "1",
+            "3/2",
+            "4"
+          ],
+          [
+            5,
+            "1",
+            "2",
+            "5"
+          ],
+          [
+            5,
+            "1",
+            "5/2",
+            "4"
+          ],
+          [
+            6,
+            "1",
+            "3/2",
+            "4"
+          ],
+          [
+            6,
+            "1",
+            "2",
+            "5"
+          ],
+          [
+            6,
+            "1",
+            "5/2",
+            "4"
+          ]
+        ],
+        "extra_or_wrong_attachment": []
+      }
+    },
+    "legato": {
+      "notes": {
+        "sha256": "3c5b3de8e9ad5388a38111729158955f2fffa2ac2ec6c135ef4d407c13bf5626",
+        "metric": "exact_note_event_f1",
+        "reference_notes": 114,
+        "candidate_notes": 114,
+        "matched": 113,
+        "precision": 0.9912280701754386,
+        "recall": 0.9912280701754386,
+        "f1": 0.9912280701754386,
+        "missing": 1,
+        "extra": 1,
+        "scope": "Exact part, measure, staff, onset, duration, spelled pitch. Not a perceptual metric; excludes rests, grace notes, ties and engraving."
+      },
+      "fingers": {
+        "reference": 17,
+        "predicted": 15,
+        "matched": 12,
+        "f1": 0.75,
+        "missing_or_wrong_attachment": [
+          [
+            7,
+            "2",
+            "3",
+            "3"
+          ],
+          [
+            4,
+            "1",
+            "2",
+            "5"
+          ],
+          [
+            4,
+            "1",
+            "5/2",
+            "4"
+          ],
+          [
+            5,
+            "1",
+            "3/2",
+            "4"
+          ],
+          [
+            5,
+            "1",
+            "2",
+            "5"
+          ]
+        ],
+        "extra_or_wrong_attachment": [
+          [
+            1,
+            "1",
+            "5/2",
+            "2"
+          ],
+          [
+            2,
+            "1",
+            "5/2",
+            "2"
+          ],
+          [
+            4,
+            "1",
+            "5/2",
+            "5"
+          ]
+        ]
+      }
+    }
+  }
+}

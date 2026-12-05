@@ -57,7 +57,7 @@ if __name__ == "__main__":
     ap.add_argument("scores", type=Path, nargs="+")
     ap.add_argument("--out", type=Path)
     args = ap.parse_args()
-    value = {p.name: evaluate(p) for p in args.scores}
+    value = {str(p): evaluate(p) for p in args.scores}
     text = json.dumps(value, indent=2)
     if args.out:
         args.out.parent.mkdir(parents=True, exist_ok=True)

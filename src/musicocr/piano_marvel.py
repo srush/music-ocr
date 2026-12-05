@@ -7,6 +7,7 @@ from pathlib import Path
 import shutil
 import tempfile
 import time
+import warnings
 import xml.etree.ElementTree as ET
 import zipfile
 
@@ -109,7 +110,13 @@ def prepare_bundle(source: Path, out: Path, *, annotations: Path | None = None,
                 # Keep the original XML tree, including fingering, lyrics and directions.
                 # music21 is only used to derive the companion playback file.
                 xml_path.write_text(xml, encoding="utf-8")
-                score = converter.parseData(xml, format="musicxml")
+                with warnings.catch_warnings(record=True) as playback_warnings:
+                    warnings.simplefilter("always")
+                    score = converter.parseData(xml, format="musicxml")
+                validation["issues"].extend(
+                    {"kind": "playback_import_warning", "message": message}
+                    for message in sorted({str(w.message) for w in playback_warnings})
+                )
                 marks = list(score.recurse().getElementsByClass(tempo.MetronomeMark))
                 bpm = marks[0].getQuarterBPM() if marks else default_tempo
                 has_repeats = root.find(".//repeat") is not None or root.find(".//ending") is not None
