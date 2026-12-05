@@ -1,0 +1,905 @@
+{
+  "description": "A Dozen a Day Book 2: 60 exercise crop regions from the existing Music project conversion. Coordinates scale with source_size. Boundaries are layout annotations, not note ground truth.",
+  "exercises": [
+    {
+      "title": "Wake Up and Stretch",
+      "slug": "01-group-1-01",
+      "page": 2,
+      "crop": [
+        0,
+        563,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Brushing Teeth",
+      "slug": "02-group-1-02",
+      "page": 3,
+      "crop": [
+        0,
+        552,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Going Down Stairs",
+      "slug": "03-group-1-03",
+      "page": 4,
+      "crop": [
+        0,
+        569,
+        2040,
+        1452
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Chinning Yourself",
+      "slug": "04-group-1-04",
+      "page": 4,
+      "crop": [
+        0,
+        1782,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Walking",
+      "slug": "05-group-1-05",
+      "page": 5,
+      "crop": [
+        0,
+        393,
+        2040,
+        1056
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Running",
+      "slug": "06-group-1-06",
+      "page": 5,
+      "crop": [
+        0,
+        1357,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Jumping",
+      "slug": "07-group-1-07",
+      "page": 6,
+      "crop": [
+        0,
+        575,
+        2040,
+        1357
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Backward Bend",
+      "slug": "08-group-1-08",
+      "page": 6,
+      "crop": [
+        0,
+        1673,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Flinging Arms Out and Back",
+      "slug": "09-group-1-09",
+      "page": 7,
+      "crop": [
+        0,
+        418,
+        2040,
+        1508
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Cartwheels",
+      "slug": "10-group-1-10",
+      "page": 7,
+      "crop": [
+        0,
+        1809,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "The Push-Up",
+      "slug": "11-group-1-11",
+      "page": 8,
+      "crop": [
+        0,
+        528,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Fit as a Fiddle and Ready To Go",
+      "slug": "12-group-1-12",
+      "page": 9,
+      "crop": [
+        0,
+        781,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Deep Breathing",
+      "slug": "13-group-2-01",
+      "page": 10,
+      "crop": [
+        0,
+        605,
+        2040,
+        1376
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Brushing Teeth",
+      "slug": "14-group-2-02",
+      "page": 10,
+      "crop": [
+        0,
+        1732,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "The Broad Jump",
+      "slug": "15-group-2-03",
+      "page": 11,
+      "crop": [
+        0,
+        671,
+        2040,
+        1697
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Chinning Yourself",
+      "slug": "16-group-2-04",
+      "page": 11,
+      "crop": [
+        0,
+        2088,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Climbing (in Place)",
+      "slug": "17-group-2-05",
+      "page": 12,
+      "crop": [
+        0,
+        554,
+        2040,
+        1725
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "The Splits",
+      "slug": "18-group-2-06",
+      "page": 12,
+      "crop": [
+        0,
+        2263,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "O-Leary",
+      "slug": "19-group-2-07",
+      "page": 13,
+      "crop": [
+        0,
+        495,
+        2040,
+        1489
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Leap Frog",
+      "slug": "20-group-2-08",
+      "page": 13,
+      "crop": [
+        0,
+        1823,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Jump the River",
+      "slug": "21-group-2-09",
+      "page": 14,
+      "crop": [
+        0,
+        514,
+        2040,
+        1225
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Whirling",
+      "slug": "22-group-2-10",
+      "page": 14,
+      "crop": [
+        0,
+        1516,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Going Up Stairs",
+      "slug": "23-group-2-11",
+      "page": 15,
+      "crop": [
+        0,
+        716,
+        2040,
+        1093
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Fit as a Fiddle and Ready To Go",
+      "slug": "24-group-2-12",
+      "page": 15,
+      "crop": [
+        0,
+        1449,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Wake Up and Stretch",
+      "slug": "25-group-3-01",
+      "page": 16,
+      "crop": [
+        0,
+        799,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Deep Breathing",
+      "slug": "26-group-3-02",
+      "page": 17,
+      "crop": [
+        0,
+        430,
+        2040,
+        1338
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Jumping Feet Apart and Flinging Arms Out",
+      "slug": "27-group-3-03",
+      "page": 17,
+      "crop": [
+        0,
+        1338,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Crossing Leg Over (Lying Down)",
+      "slug": "28-group-3-04",
+      "page": 18,
+      "crop": [
+        0,
+        634,
+        2040,
+        1565
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Chinning Yourself",
+      "slug": "29-group-3-05",
+      "page": 18,
+      "crop": [
+        0,
+        2052,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Tip-toe Running (in Place)",
+      "slug": "30-group-3-06",
+      "page": 19,
+      "crop": [
+        0,
+        548,
+        2040,
+        1338
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Kicking Right Leg",
+      "slug": "31-group-3-07",
+      "page": 19,
+      "crop": [
+        0,
+        1635,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Kicking Left Leg",
+      "slug": "32-group-3-08",
+      "page": 20,
+      "crop": [
+        0,
+        607,
+        2040,
+        1386
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Jumping Like a Frog (Both Feet at Once)",
+      "slug": "33-group-3-09",
+      "page": 20,
+      "crop": [
+        0,
+        1638,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Running",
+      "slug": "34-group-3-10",
+      "page": 21,
+      "crop": [
+        0,
+        461,
+        2040,
+        1244
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Cartwheels",
+      "slug": "35-group-3-11",
+      "page": 21,
+      "crop": [
+        0,
+        1603,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Fit as a Fiddle and Ready To Go",
+      "slug": "36-group-3-12",
+      "page": 22,
+      "crop": [
+        0,
+        893,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Deep Breathing",
+      "slug": "37-group-4-01",
+      "page": 23,
+      "crop": [
+        0,
+        448,
+        2040,
+        1320
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Cartwheels",
+      "slug": "38-group-4-02",
+      "page": 23,
+      "crop": [
+        0,
+        1638,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Walking on Stilts",
+      "slug": "39-group-4-03",
+      "page": 24,
+      "crop": [
+        0,
+        711,
+        2040,
+        1197
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Walking a Tightrope",
+      "slug": "40-group-4-04",
+      "page": 24,
+      "crop": [
+        0,
+        1953,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Chinning Yourself",
+      "slug": "41-group-4-05",
+      "page": 25,
+      "crop": [
+        0,
+        697,
+        2040,
+        1112
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Going Up and Down a Rope",
+      "slug": "42-group-4-06",
+      "page": 25,
+      "crop": [
+        0,
+        1601,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Skipping",
+      "slug": "43-group-4-07",
+      "page": 26,
+      "crop": [
+        0,
+        542,
+        2040,
+        1169
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Running",
+      "slug": "44-group-4-08",
+      "page": 26,
+      "crop": [
+        0,
+        1470,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Turning Right Leg Around in a Circle",
+      "slug": "45-group-4-09",
+      "page": 27,
+      "crop": [
+        0,
+        597,
+        2040,
+        1357
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Turning Left Leg Around in a Circle",
+      "slug": "46-group-4-10",
+      "page": 27,
+      "crop": [
+        0,
+        1671,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Hanging by Your Knees",
+      "slug": "47-group-4-11",
+      "page": 28,
+      "crop": [
+        0,
+        734,
+        2040,
+        1206
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Fit as a Fiddle and Ready To Go",
+      "slug": "48-group-4-12",
+      "page": 28,
+      "crop": [
+        0,
+        1605,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Deep Breathing",
+      "slug": "49-group-5-01",
+      "page": 29,
+      "crop": [
+        0,
+        532,
+        2040,
+        1367
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Sliding Down a Pole (a Little Bit at a Time)",
+      "slug": "50-group-5-02",
+      "page": 29,
+      "crop": [
+        0,
+        1367,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Chinning Yourself",
+      "slug": "51-group-5-03",
+      "page": 30,
+      "crop": [
+        0,
+        436,
+        2040,
+        754
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Cartwheels",
+      "slug": "52-group-5-04",
+      "page": 30,
+      "crop": [
+        0,
+        1066,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Bicycle Exercise",
+      "slug": "53-group-5-05",
+      "page": 31,
+      "crop": [
+        0,
+        456,
+        2040,
+        1565
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "The Splits",
+      "slug": "54-group-5-06",
+      "page": 31,
+      "crop": [
+        0,
+        1828,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Up and Down the Stairs",
+      "slug": "55-group-5-07",
+      "page": 32,
+      "crop": [
+        0,
+        689,
+        2040,
+        1555
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Running Down a Hill",
+      "slug": "56-group-5-08",
+      "page": 32,
+      "crop": [
+        0,
+        2044,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Deep Knee Bend",
+      "slug": "57-group-5-09",
+      "page": 33,
+      "crop": [
+        0,
+        581,
+        2040,
+        1518
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Leap Frog",
+      "slug": "58-group-5-10",
+      "page": 33,
+      "crop": [
+        0,
+        1828,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Climbing",
+      "slug": "59-group-5-11",
+      "page": 34,
+      "crop": [
+        0,
+        520,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    },
+    {
+      "title": "Fit as a Fiddle and Ready To Go",
+      "slug": "60-group-5-12",
+      "page": 35,
+      "crop": [
+        0,
+        597,
+        2040,
+        2640
+      ],
+      "source_size": [
+        2040,
+        2640
+      ]
+    }
+  ]
+}
