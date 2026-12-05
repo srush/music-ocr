@@ -1,0 +1,14 @@
+.venv/
+vendor/
+output/
+tmp/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+*.pyc
+.ruff_cache/
+.musicocr-browser/
+.env
+.env.*
+dist/
+build/
